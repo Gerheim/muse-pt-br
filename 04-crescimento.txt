@@ -1,0 +1,7 @@
+Exemplo fictício para testar. Nos 7 dias anteriores tive alcance de 2.000, 40 salvamentos e 10 compartilhamentos. Nos últimos 7 dias tive 3.000, 45 e 30, respectivamente.
+
+Compare dois períodos completos de mesma duração usando os dados agregados do meu perfil ou os números fornecidos. Se faltarem dados, peça apenas os totais necessários. Separe formatos e tráfego pago quando possível. Identifique claramente dados fictícios. Mostre uma tabela com antes, depois e variação. Calcule a variação relativa como (atual/anterior − 1) × 100. Para cada período, divida salvamentos e compartilhamentos separadamente pelo alcance e multiplique por 100. Compare essas taxas em pontos percentuais. Se a base for zero ou desconhecida, sinalize que não é possível calcular.
+
+Explique onde volume e taxa contam histórias diferentes. Separe fatos de hipóteses. Sugira um experimento de 7 dias com uma única mudança, métrica principal e critério de decisão. Se só houver totais, não atribua o resultado a um post específico.
+
+Responda em português do Brasil. Use apenas fontes públicas ou dados que eu autorizei. Entregue o resultado aqui, sem publicar, enviar mensagens ou agendar ações.

@@ -1,0 +1,7 @@
+Quero mostrar como transformar anotações soltas em uma lista de tarefas usando IA.
+
+Crie um Reel vertical de 24 segundos para iniciantes. Escreva duas aberturas alternativas, uma mostrando o resultado e outra partindo da dificuldade. Escolha uma e monte uma tabela com tempo, imagem ou ação, fala e texto na tela. Divida em 0–3 s, 3–10 s, 10–20 s e 20–24 s. Limite a fala total a 52 palavras e cada texto na tela a 6 palavras. Use linguagem brasileira natural.
+
+Mostre um exemplo fictício de antes e depois, inclua o comando exato para copiar e termine com uma única ação. Não invente botões, preços ou funções. Se faltar confirmação da interface, descreva a ação de forma genérica. Confira a contagem das palavras e a duração prevista. Entregue também capa com até 5 palavras e legenda curta com o comando completo.
+
+Responda em português do Brasil. Use apenas fontes públicas ou dados que eu autorizei. Entregue o resultado aqui, sem publicar, enviar mensagens ou agendar ações.
