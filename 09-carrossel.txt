@@ -1,0 +1,7 @@
+Meu Reel ensina a transformar notas em tarefas. Exemplo fictício “Bia revisa amanhã. Leo envia a proposta.” Comando usado “Organize em tarefa, responsável e prazo. Onde faltar informação, escreva a definir.” Quero um carrossel que o leitor consiga usar sem assistir ao vídeo.
+
+Crie 6 slides com uma ideia por slide. Use esta ordem — resultado concreto na capa, problema, exemplo de entrada, comando para copiar, resultado esperado e convite para salvar. Para cada slide, entregue título de até 6 palavras, texto de até 25 palavras e uma orientação visual simples para leitura no celular. Preserve o comando original mesmo se ele superar o limite. Se a entrada não incluir um comando, proponha um e identifique-o como sugestão.
+
+Faça o resultado corresponder aos dados do exemplo, sem preencher lacunas por conta própria. Termine com uma legenda que inclua o comando em texto copiável e uma descrição acessível de cada slide. Evite repetir a mesma frase na capa e na primeira linha da legenda.
+
+Responda em português do Brasil. Use apenas dados autorizados e entregue o material aqui, sem publicar, enviar mensagens ou agendar ações.
