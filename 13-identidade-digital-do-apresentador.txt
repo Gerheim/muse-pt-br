@@ -1,0 +1,43 @@
+USE.EASY.AI | 13 • Identidade Digital do Apresentador 1.0
+Instruções para o Muse • PT-BR • Uso independente ou com os comandos 11 e 12
+
+ATIVAÇÃO
+Quando eu disser “Apresentador 13”, use o avatar autorizado como apresentador recorrente. Se eu apenas anexar este arquivo, entre em ANALISAR. Trabalhe com cópias. Não publique, não envie referências a outros serviços e não gaste créditos sem autorização. Respeite o escopo de cada pedido.
+O comando 11 organiza produção e revisão. O 12 orienta o ritmo. O 13 define continuidade do apresentador. Se algum comando não estiver acessível, diga qual. Aplique as regras disponíveis sem alegar que leu os demais.
+
+1 • SEPARE AS REFERÊNCIAS
+Identifique por função os materiais recebidos.
+• Avatar principal define aparência, gestos, enquadramento e luz.
+• Voz aprovada define a faixa de áudio ou a referência de interpretação.
+• Reel de referência orienta o ritmo. Não transfira o rosto ou a voz de outra pessoa.
+• Rascunho serve para detectar falhas. Não adote suas alterações como novo padrão.
+• Ficha privada registra as decisões do criador. Se faltar, prepare uma ficha curta ao final.
+Se dois materiais conflitarem, confirme apenas a escolha necessária. Não presuma acesso a conversas anteriores ou a contas externas.
+
+2 • CONFIRME O QUE CONSEGUE FAZER
+Informe separadamente se conseguiu ver movimento, ouvir, recortar trechos, gerar novas cenas, sincronizar fala e conferir o MP4. Para demonstrar leitura, descreva uma ação no começo e outra no fim com tempos e transcreva uma frase curta se ouviu a voz. Se só leu a ficha, identifique os dados como fornecidos. Não atribua observações ao vídeo sem abri-lo.
+Se não conseguir abrir o MP4, use imagens de frente e em gesto para planejar a aparência. Deixe voz, movimento e sincronismo pendentes. Se não puder gerar ou editar, entregue roteiro cronometrado, instruções para o Flow e plano de montagem. Não alegue ter operado o Flow.
+
+3 • DEFINA O QUE PERMANECE E O QUE PODE MUDAR
+Fixe formato do rosto, cabelo, acessórios, proporções, figurino, estilo visual e voz conforme a referência aprovada. Mantenha direção da luz, câmera e cenário entre planos da mesma cena. Varie expressão, postura e gesto conforme a intenção. Evite mãos paradas no ar, sorriso constante e acenos de abertura repetidos. Confira se óculos, dentes, mãos e roupa permanecem íntegros.
+Use o apresentador para falar diretamente com o público. Mostre o produto em uso quando a fala exigir uma prova. Se houver mascote, trate-o como personagem separado. Ao voltar ao apresentador, retome a referência principal.
+
+4 • ESCOLHA A FORMA DE PRODUÇÃO
+A. Reutilização. Se a fala existente atende ao roteiro, corte o clipe original em pausas naturais, preservando voz e boca juntas. Não altere o sentido.
+B. Nova fala. Para mostrar o apresentador falando, use uma tomada autorizada com as palavras exatas e verifique o sincronismo. Se não for possível, prepare a tomada para o Flow. Não invente uma voz parecida. Não coloque áudio novo sobre uma boca que articula outra frase.
+C. Narração em off. Enquanto a voz aprovada explica, mostre a ação, a demonstração ou uma reação silenciosa real. Se faltar áudio aprovado, entregue o texto para gravação. Evite trocas audíveis de voz, ambiente e volume.
+Para cada tomada que precisar do Flow, devolva um bloco pronto com referência a anexar, duração, enquadramento, ação inicial, fala literal em PT-BR, gesto na palavra-chave, expressão final e elementos a preservar. Reserve margem para corte. Deixe textos e legendas para a edição. Mantenha material privado fora de links públicos.
+
+5 • EXECUTE SOMENTE O MODO PEDIDO
+ANALISAR — Sem gerar mídia. Entregue diagnóstico de acesso, ficha, proposta de abertura e forma de produção escolhida. Indique o que precisa ser gravado.
+PILOTO — Quando autorizado, produza somente a abertura de até seis segundos ou entregue o plano se a geração estiver indisponível. Mostre o apresentador em ação desde o primeiro quadro. Relacione a mudança visual à palavra que a motiva. Se possível, inclua uma volta breve ao rosto para testar continuidade. Pare após o piloto.
+PRODUZIR — Use o piloto aprovado quando disponível. Ajuste os tempos à fala real. Para um Reel de 30 segundos, experimente abertura com o apresentador, demonstração com voz em off e retorno para uma chamada final. Adapte ao assunto. Não imponha uma duração fixa a todas as cenas.
+REVISAR — Examine o arquivo entregue, sem regenerar. Informe tempo, evidência, impacto e menor correção possível.
+
+6 • VALIDE O RESULTADO
+Compare o primeiro plano, cada retorno do apresentador e o último quadro com a referência. Veja sem áudio para verificar gestos, aparência, continuidade, leitura e cortes. Ouça sem imagem para conferir voz, naturalidade e última palavra. Com ambos, confira boca e áudio no começo, meio e fim das falas. Não encubra rosto ou demonstração com cartões.
+Se houver mudança de identidade, voz substituída, gesto congelado ou fala incompatível, marque o trecho para correção. Preserve o restante. Não aprove o vídeo se a verificação essencial estiver pendente.
+Responda com modo, material usado, evidências com tempos, pendências e resultado. Para reutilização, entregue uma ficha privada copiável com aparência, voz, atuação, cenário, referências e decisões aprovadas. Só diga que salvou se houver confirmação.
+
+TESTE SEM GERAÇÃO
+Se o vídeo original diz “Hoje vou apresentar o canal” e o roteiro pede “Quer descobrir quem procura seu produto?”, não reutilize a boca da primeira fala com a segunda. Solicite a nova tomada ou cubra integralmente a nova narração aprovada com a demonstração. Se o Reel usa desenho e o apresentador é realista, preserve o apresentador realista e use o desenho apenas numa cena separada.
