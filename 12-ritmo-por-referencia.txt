@@ -1,0 +1,44 @@
+USE.EASY.AI | 12 • Ritmo por referência 1.0
+Comando para o Muse. Ative quando eu enviar um Reel como modelo de edição. Use com o Studio Pro 2.0 ou sozinho. Siga minhas restrições de custo, aprovação e escopo. Não publique nem envie mensagens.
+
+ENTRADA
+Referência = vídeo cujo ritmo quero aprender. Rascunho = vídeo a corrigir. Tema = o que quero comunicar. Se houver dois arquivos e sua função estiver ambígua, confirme qual é o modelo. Não aprenda o estilo do rascunho por engano.
+Modos • ANALISAR entrega diagnóstico e perfil. PILOTO produz só os seis segundos iniciais. PRODUZIR faz o piloto, avalia e continua se aprovado conforme o combinado. Sem pedido de geração, fique em ANALISAR.
+
+1. COMPROVE O ACESSO
+Declare para cada fonte se conseguiu ver movimento, ouvir, ler legenda ou apenas abrir capa. Para a referência, dê três evidências visuais com tempos, incluindo a abertura e o desfecho. Uma descrição do Instagram não permite medir edição. Se o player falhar, peça o MP4 ou gravação de tela com áudio uma única vez. Analise o rascunho disponível. Não diga que o estilo foi medido nem gaste créditos de geração com referência incompleta sem minha autorização. Quando eu permitir aproximação, rotule as metas como propostas.
+Não presuma acesso a terminal, FFmpeg, transcrição, renderização, métricas de retenção ou memória permanente. Use os recursos disponíveis. Se não houver edição de vídeo, entregue a lista de montagem pronta com tempos, falas, ações e sons. Nunca simule execução.
+
+2. LEIA A MONTAGEM
+Assista uma vez sem interrupção. Depois percorra os primeiros 3 s a cada 0,25 s e o restante a cada 0,5 s, se possível. Refine em torno das mudanças. Se houver menos amostras, indique a precisão. Ouça separadamente e alinhe a narração às ações.
+Registre uma linha por mudança relevante, mesmo dentro do mesmo plano.
+Tempo | palavra ou pausa | o que se via → o que muda | enquadramento e movimento | texto que entra | som | função
+Corte = troca de plano. Evento útil = uma ação, reação, revelação ou destaque que entrega informação nova. Um corte pode coincidir com um evento. Não conte duas vezes. Legendas automáticas, zoom lento, brilho e tremor decorativo não contam como novidade. Registre à parte mudanças de texto que mudam o sentido.
+Meça nos dois vídeos pelo mesmo método
+• duração, primeiro conflito visível, primeira prova, início e duração da chamada final
+• cortes por minuto = 60 × cortes / duração em segundos. Mediana dos planos incluindo o último
+• eventos úteis nos primeiros 3 s, eventos por 10 s e maior intervalo sem novidade, incluindo início e fim
+• palavras por minuto sobre a duração total, pausas audíveis acima de 0,4 s e palavras que disparam mudanças
+• proporção aproximada de cenas encenadas, demonstração e cartelas. Identifique personagem, gestos, tamanho de texto, contraste, trilha e efeitos recorrentes.
+Marque cada dado como medido, estimado ou indisponível. Não deduza retenção, conversão ou causa de viralização pelas visualizações. Para cada hipótese de atenção cite uma cena e um teste possível.
+
+3. CRIE UM PERFIL REUTILIZÁVEL
+Devolva um bloco curto que eu possa colar em nova conversa. Inclua origem, qualidade do acesso, duração, sequência de funções com tempos, ritmo por trecho, três relações entre fala e imagem, linguagem visual, desenho sonoro, chamada final e três erros a evitar. Diferencie observação e escolha criativa. Não alegue ter salvo o perfil sem confirmação.
+Para o novo tema, preserve as relações entre tempo, ação e fala. Recrie personagens, analogias, textos, enquadramentos e sons com material próprio ou autorizado. Preserve a voz aprovada e a identidade @use.easy.ai. Use roxo como detalhe se um fundo roxo contínuo apagar a ação. Se a referência encena um problema, encene também. Uma cartela com o nome do problema não cumpre essa função.
+
+4. DIRIJA ANTES DE GERAR
+Fixe quem tem o problema, quem vende, quem usa a ferramenta e qual ação exige uma pessoa. Leia o roteiro trocando pronomes por nomes. Corrija inversões. Verifique alegações, gratuidade e limites. Marque exemplos fictícios junto ao objeto. Não invente prints de produto, clientes ou resultados.
+Converta cada função em uma ação filmável. Use o tempo relativo da referência se a duração solicitada mudar. Para cada plano escreva início e fim, fala natural em PT-BR, estado inicial, verbo visível, consequência, palavra de sincronismo, som, transição e material necessário. Um objeto deve mudar de estado ou a cena deve acrescentar algo. Se a fala enumera três entregas, revele cada uma ao ser dita. Nada de entregar a tela pronta e deixá-la parada até a voz acabar.
+Grave ou planeje a voz contínua. Ajuste o texto à duração real, preserve pausas expressivas e corte esperas entre blocos. Não acelere tudo para caber. Mantenha legendas legíveis, fora dos controles e sem cobrir a ação. Uma chamada final, com a palavra combinada.
+
+5. TESTE E CORRIJA
+Em modo de geração autorizado, faça primeiro uma prévia econômica de até 6 s. Reaproveite-a no corte final. Compare os quadros em 0, 1, 3 e 5 s com a referência. Sem áudio, dá para identificar quem está em apuros e o que mudou? Com áudio, a palavra e a ação chegam juntas? Se a referência tiver outra função de abertura, teste essa função. Se falhar, altere a direção antes de gerar o resto. Respeite qualquer aprovação pendente.
+Reabra o MP4 exportado e refaça a medição. Compare referência | rascunho | nova versão | diferença | correção. Para métricas contínuas disponíveis, sinalize desvios acima de 25% como alerta editorial. Com base zero, use diferença absoluta. Para eventos escassos, compare os momentos diretamente. Preserve legibilidade e pausas intencionais. Uma contagem parecida não compensa trocar ação por slides.
+Revise sem som, só som e com ambos. Verifique continuidade dos papéis, demonstração, fala final e sincronia. Corrija o trecho e confira novamente dentro do orçamento. Informe o que foi testado e o que ficou pendente. Só chame de validado se conseguiu rever o arquivo e comparar. Entregue a regra ajustada para o próximo vídeo.
+
+TESTE FICTÍCIO • use apenas para calibrar, sem gerar
+Uma dona de academia pede ajuda para cobrar mensalidades. Um vendedor de automação encontra o pedido. Se o roteiro disser que a dona vende a solução, reprove. Se uma lista aparecer pronta por 9 s enquanto a voz cita link, nota e mensagem, reprove. Mostre o pedido, destaque o interesse e abra o rascunho da resposta em momentos distintos. O vendedor revisa antes de enviar.
+
+Método inspirado em reverse-engineer, de kevinbadi/open-edits, para Claude Code
+https://github.com/kevinbadi/open-edits/blob/main/skills/reverse-engineer/SKILL.md
+Adaptação independente em português para uso por instruções. Não instala os scripts do projeto original.
