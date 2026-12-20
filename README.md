@@ -1,10 +1,12 @@
 # Muse em português • use.easy.ai
 
-Onze comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
+Doze comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
 
 ## Reels Studio Pro 2.0 • Comece aqui
 
 Para produzir um vídeo, [copie o comando de ativação](#ativar-studio-2) e faça o teste inicial. O protocolo orienta o Muse conforme os recursos disponíveis na conversa.
+
+Para trabalhar a partir de um Reel, [ative o comando 12](#12-ritmo-por-referência).
 
 ## Escolha seu comando
 
@@ -21,6 +23,7 @@ Para produzir um vídeo, [copie o comando de ativação](#ativar-studio-2) e fa�
 | Reaproveitar um tutorial em seis slides | [Do Reel ao carrossel](09-carrossel.txt) |
 | Criar ou revisar um Reel completo, da narração à imagem | [Reels Studio Pro 1.0](10-reels-studio-pro.txt) |
 | Produzir com validação de fontes, revisão do MP4 e acompanhamento de qualidade | [Reels Studio Pro 2.0](11-reels-studio-pro-v2.txt) |
+| Analisar o ritmo de um vídeo e testar uma abertura original | [Ritmo por referência](12-ritmo-por-referencia.txt) |
 
 ## Como usar
 
@@ -214,6 +217,19 @@ Se o Muse perder o contexto, reenvie o comando de ativação. O teste simulado v
 ### Medir a qualidade
 
 A meta é aprovar pelo menos 9 dos próximos 10 vídeos na primeira entrega. Registre o retorno em privado. Use “Aprovado de primeira” ou “Precisou de ajuste” e indique o trecho. A ausência de resposta fica pendente. Quando uma falha se repetir em dois vídeos, transforme-a em uma regra preventiva e teste a correção no próximo vídeo.
+
+## 12. Ritmo por referência
+
+Use o [comando 12](12-ritmo-por-referencia.txt) sozinho ou com o Studio Pro 2.0. Anexe o vídeo de referência e, se houver, o rascunho. Identifique cada um pelo nome. Se o Muse só conseguir ler a legenda do Reel, envie o MP4 com áudio.
+
+```text
+Leia e aplique o comando 12 nesta conversa.
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/12-ritmo-por-referencia.txt
+
+Comece em modo ANALISAR. Confirme quais vídeos conseguiu ver e ouvir. Compare a abertura, as ações dentro de cada plano, as pausas e a chamada final. Mostre três exemplos com tempos e proponha um roteiro original com o ritmo da referência. Aguarde minha aprovação antes de gerar vídeo.
+```
+
+Depois de revisar o roteiro, peça **PILOTO** para testar até seis segundos. Use **PRODUZIR** quando quiser o vídeo completo. A geração e a revisão dependem dos recursos disponíveis no Muse.
 
 ## Confira o resultado
 
