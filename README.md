@@ -1,6 +1,10 @@
 # Muse em português • use.easy.ai
 
-Dez comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
+Onze comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
+
+## Reels Studio Pro 2.0 • Comece aqui
+
+Para produzir um vídeo, [copie o comando de ativação](#ativar-studio-2) e faça o teste inicial. O protocolo orienta o Muse conforme os recursos disponíveis na conversa.
 
 ## Escolha seu comando
 
@@ -15,7 +19,8 @@ Dez comandos gratuitos para quem cria conteúdo com IA. Projeto independente, se
 | Transformar comentários em ideias de vídeo | [Das dúvidas à pauta](07-duvidas.txt) |
 | Saber o que filmar em cada trecho do roteiro | [Plano de gravação no celular](08-gravacao.txt) |
 | Reaproveitar um tutorial em seis slides | [Do Reel ao carrossel](09-carrossel.txt) |
-| Criar ou revisar um Reel completo, da narração à imagem | [Reels Studio Pro](10-reels-studio-pro.txt) |
+| Criar ou revisar um Reel completo, da narração à imagem | [Reels Studio Pro 1.0](10-reels-studio-pro.txt) |
+| Produzir com validação de fontes, revisão do MP4 e acompanhamento de qualidade | [Reels Studio Pro 2.0](11-reels-studio-pro-v2.txt) |
 
 ## Como usar
 
@@ -178,6 +183,37 @@ Sem evidência, marque o critério como não verificado. Se algum critério não
 8. Entregue sem sobrecarregar o criador
 Se o vídeo estiver pronto, apresente o arquivo primeiro, seguido das correções principais e do que foi verificado. Informe a nota apenas se aplicável. Se ainda houver pendências, liste tempo, problema e ação necessária. Se só puder analisar o vídeo, entregue uma lista de cortes e ajustes com tempos observados. Se só puder planejar, entregue roteiro cronometrado, narração limpa para copiar, instruções visuais e legenda do post. Nunca trate o roteiro como vídeo final.
 ```
+
+## 11. Reels Studio Pro 2.0
+
+### Ativar Studio 2
+
+Cole este pedido no Muse. Se ele não conseguir abrir o link, anexe o [arquivo completo](11-reels-studio-pro-v2.txt) à conversa.
+
+```text
+Leia integralmente o protocolo em
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/11-reels-studio-pro-v2.txt
+
+Adote o Reels Studio Pro 2.0 como padrão para os vídeos do @use.easy.ai no lugar da versão anterior. Resolva as decisões rotineiras de criação e edição. Aplique o processo desde a pesquisa e seleção das imagens até a revisão do MP4.
+
+Execute agora o teste Studio 2 em modo simulado, sem gerar mídia. Informe a versão lida, as regras que consegue aplicar, as etapas autônomas, as limitações e o resultado de cada teste. Confirme se consegue manter o protocolo em novas conversas. Só declare que salvou uma preferência se puder verificar a gravação.
+
+Acompanhe os próximos dez vídeos conforme a seção de acompanhamento. Aguarde meu tema.
+```
+
+### Pedir um vídeo
+
+Depois de confirmar a leitura, envie um pedido curto como este.
+
+```text
+Studio 2 | Crie um Reel sobre cinco ferramentas gratuitas de IA para quem trabalha com Excel. Mostre um resultado real de cada ferramenta.
+```
+
+Se o Muse perder o contexto, reenvie o comando de ativação. O teste simulado verifica a interpretação das regras. A revisão real exige abrir o vídeo exportado, conferir imagem sem som, áudio isolado e reprodução completa com som.
+
+### Medir a qualidade
+
+A meta é aprovar pelo menos 9 dos próximos 10 vídeos na primeira entrega. Registre o retorno em privado. Use “Aprovado de primeira” ou “Precisou de ajuste” e indique o trecho. A ausência de resposta fica pendente. Quando uma falha se repetir em dois vídeos, transforme-a em uma regra preventiva e teste a correção no próximo vídeo.
 
 ## Confira o resultado
 
