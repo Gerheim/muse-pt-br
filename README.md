@@ -1,12 +1,14 @@
 # Muse em português • use.easy.ai
 
-Doze comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
+Treze comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
 
 ## Reels Studio Pro 2.0 • Comece aqui
 
 Para produzir um vídeo, [copie o comando de ativação](#ativar-studio-2) e faça o teste inicial. O protocolo orienta o Muse conforme os recursos disponíveis na conversa.
 
 Para trabalhar a partir de um Reel, [ative o comando 12](#12-ritmo-por-referência).
+
+Para manter o mesmo avatar em vários vídeos, [ative o comando 13](#13-identidade-digital-do-apresentador).
 
 ## Escolha seu comando
 
@@ -24,6 +26,7 @@ Para trabalhar a partir de um Reel, [ative o comando 12](#12-ritmo-por-referênc
 | Criar ou revisar um Reel completo, da narração à imagem | [Reels Studio Pro 1.0](10-reels-studio-pro.txt) |
 | Produzir com validação de fontes, revisão do MP4 e acompanhamento de qualidade | [Reels Studio Pro 2.0](11-reels-studio-pro-v2.txt) |
 | Analisar o ritmo de um vídeo e testar uma abertura original | [Ritmo por referência](12-ritmo-por-referencia.txt) |
+| Manter o avatar e a voz entre cenas | [Identidade Digital do Apresentador](13-identidade-digital-do-apresentador.txt) |
 
 ## Como usar
 
@@ -230,6 +233,19 @@ Comece em modo ANALISAR. Confirme quais vídeos conseguiu ver e ouvir. Compare a
 ```
 
 Depois de revisar o roteiro, peça **PILOTO** para testar até seis segundos. Use **PRODUZIR** quando quiser o vídeo completo. A geração e a revisão dependem dos recursos disponíveis no Muse.
+
+## 13. Identidade Digital do Apresentador
+
+O [comando 13](13-identidade-digital-do-apresentador.txt) orienta o Muse a manter a aparência, a voz e os gestos do apresentador entre cenas. Funciona sozinho ou junto com os comandos 11 e 12. Mantenha a ficha, a voz e os vídeos em uma conversa privada. Anexe apenas material autorizado.
+
+```text
+Leia e aplique Apresentador 13 nesta conversa.
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/13-identidade-digital-do-apresentador.txt
+
+Modo ANALISAR. O vídeo anexado é a referência do apresentador. Use a ficha privada se estiver disponível. Confirme o que conseguiu ver e ouvir. Proponha uma abertura de seis segundos e indique se consigo aproveitar o vídeo existente ou se preciso de uma nova tomada no Flow. Não gere mídia nem consuma créditos.
+```
+
+Se o link não abrir, anexe o arquivo de instruções. Depois da análise, peça **PILOTO** para testar a abertura, **REVISAR** para conferir um arquivo ou **PRODUZIR** para montar o vídeo completo. A execução depende dos recursos disponíveis na conversa. O comando não conecta o Muse ao Flow nem garante a reprodução de rosto e voz.
 
 ## Confira o resultado
 
