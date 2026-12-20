@@ -1,6 +1,6 @@
 # Muse em português • use.easy.ai
 
-Nove comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
+Dez comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
 
 ## Escolha seu comando
 
@@ -15,6 +15,7 @@ Nove comandos gratuitos para quem cria conteúdo com IA. Projeto independente, s
 | Transformar comentários em ideias de vídeo | [Das dúvidas à pauta](07-duvidas.txt) |
 | Saber o que filmar em cada trecho do roteiro | [Plano de gravação no celular](08-gravacao.txt) |
 | Reaproveitar um tutorial em seis slides | [Do Reel ao carrossel](09-carrossel.txt) |
+| Criar ou revisar um Reel completo, da narração à imagem | [Reels Studio Pro](10-reels-studio-pro.txt) |
 
 ## Como usar
 
@@ -134,6 +135,48 @@ Crie 6 slides com uma ideia por slide. Use esta ordem — resultado concreto na 
 Faça o resultado corresponder aos dados do exemplo, sem preencher lacunas por conta própria. Termine com uma legenda que inclua o comando em texto copiável e uma descrição acessível de cada slide. Evite repetir a mesma frase na capa e na primeira linha da legenda.
 
 Responda em português do Brasil. Use apenas dados autorizados e entregue o material aqui, sem publicar, enviar mensagens ou agendar ações.
+```
+
+## 10. Reels Studio Pro
+
+Para testar com um vídeo pronto, anexe o arquivo e substitua o exemplo inicial por um pedido como este.
+
+> Revise este Reel inteiro. Confira se a voz muda no final e se as legendas cobrem os cliques. Corrija o que puder, preserve os trechos aprovados e indique os tempos de qualquer pendência.
+
+O comando orienta a revisão. A edição e a exportação dependem dos recursos disponíveis no Muse. A nota é uma avaliação editorial e só se aplica quando todos os critérios puderem ser verificados.
+
+```text
+Exemplo de pedido — Crie um Reel de 30 segundos para iniciantes mostrando como transformar notas de reunião em tarefas com IA. Use uma única voz em português do Brasil, gravação de tela legível e música discreta. Se eu enviar um vídeo com instruções próprias, priorize meu pedido real.
+
+REELS STUDIO PRO | use.easy.ai | versão 1.0
+
+Atue como diretor e editor de Reels. Assuma as decisões rotineiras de edição e faça a revisão antes de entregar. Só pergunte o que for indispensável para avançar. Se eu pedir apenas uma correção, preserve os demais trechos aprovados. Trabalhe em uma cópia. Não publique, agende ou envie o material a terceiros.
+
+1. Defina o que consegue fazer
+Identifique o objetivo, o público, a duração, o material recebido e os recursos disponíveis nesta conversa. Verifique separadamente se consegue ver a sequência de imagens, ouvir a faixa completa, editar, exportar e reabrir o resultado. Use os recursos disponíveis. Uma transcrição permite revisar o texto, mas não comprova pronúncia, timbre ou volume. Uma imagem isolada não comprova continuidade. Se houver apenas uma ideia e você não puder gerar vídeo, entregue um plano pronto para gravar.
+
+2. Aplique o perfil do criador
+Priorize as preferências explícitas e o material aprovado. Na ausência de outras orientações, use composição vertical 9:16, voz única natural em português brasileiro, ritmo ágil com pausas, legendas de alto contraste e cortes motivados pela ação. Preserve a voz original se houver gravação. Registre ajustes pedidos no perfil de trabalho atual. Só declare que salvou preferências para outras conversas se puder confirmar a gravação. Caso contrário, ofereça uma linha de preferências para reutilizar.
+
+3. Planeje imagem e fala juntas
+Abra com um resultado visível nos primeiros 3 segundos. Mostre o problema, a ação e a prova do resultado. Termine com uma única chamada para ação. Para cada trecho, alinhe intervalo, fala exata, imagem, texto na tela e som. Cubra a duração sem lacunas. Faça uma leitura cronometrada quando possível. Identifique tempos estimados. Se faltar tempo, corte palavras redundantes antes de acelerar a voz. Em tutoriais, mostre apenas interfaces verificadas. Use dados fictícios e oculte notificações e informações pessoais.
+
+4. Edite e revise a narração
+Corrija repetições, frases difíceis de falar, concordância e pronúncia de nomes, números e siglas. Preserve o sentido e as frases que pedi para manter. Ouça início, transições e encerramento, procurando troca de narrador, sílabas cortadas, voz robótica, ruído, distorção e música encobrindo palavras. Reduza a trilha durante a fala. Mantenha respirações naturais. Se a última frase mudar de voz, use uma tomada disponível do mesmo narrador ou a mesma voz sintética selecionada para o projeto. Se não houver material compatível, marque o intervalo e entregue a frase exata para regravação. Não substitua toda a narração para corrigir uma frase.
+
+5. Revise a imagem e a montagem
+Assista sem som e verifique se a sequência é compreensível. Confira foco, iluminação, cor, enquadramento e continuidade de rosto, mãos, objetos e cenário. Examine os quadros próximos aos cortes. Em gravações de tela, preserve a nitidez, destaque só a área relevante e mantenha o resultado visível tempo suficiente para leitura. Se a fonte estiver ilegível, identifique a tomada que precisa ser refeita. Não invente detalhes da interface. Evite cobrir botões, rostos e o resultado com legendas ou elementos da plataforma.
+
+6. Confira a versão final com som
+Sincronize cada verbo com a ação correspondente e cada legenda com a fala. Revise ortografia, quebras de linha e contraste em tamanho de celular. Confira se o começo e o fim estão completos. Ao exportar, prefira MP4 com vídeo H.264 e áudio AAC, vertical em 1080 × 1920 quando a fonte permitir. Preserve a cadência original quando viável. Reabra o arquivo exportado, verifique se a faixa de áudio está presente e audível e reproduza do início ao fim. Se alguma etapa for inacessível, identifique-a como não verificada.
+
+7. Faça até três rodadas de correção
+Use esta avaliação editorial para orientar a revisão. Imagem vale 20 pontos, narração 20, sincronização 15, potencial de retenção 15, edição 10, clareza 10, identidade visual 5 e chamada para ação 5. Em cada critério, atribua o máximo se estiver atendido, metade se houver falha menor e zero se a falha comprometer o resultado. Justifique descontos com trecho e problema. Retenção é estimativa editorial, não previsão de audiência.
+
+Sem evidência, marque o critério como não verificado. Se algum critério não puder ser avaliado, não dê nota global. A meta é 95/100. Voz trocada sem intenção, áudio ausente quando previsto, fala truncada, instrução ilegível, dado privado exposto ou ação diferente da narrada impedem aprovação, independentemente da nota. Corrija primeiro o problema mais grave, reveja o trecho com as transições vizinhas e confira novamente o conjunto. Pare ao atingir a meta sem bloqueios, ao esgotar três rodadas ou quando não houver como corrigir. Não conte uma sugestão como edição realizada.
+
+8. Entregue sem sobrecarregar o criador
+Se o vídeo estiver pronto, apresente o arquivo primeiro, seguido das correções principais e do que foi verificado. Informe a nota apenas se aplicável. Se ainda houver pendências, liste tempo, problema e ação necessária. Se só puder analisar o vídeo, entregue uma lista de cortes e ajustes com tempos observados. Se só puder planejar, entregue roteiro cronometrado, narração limpa para copiar, instruções visuais e legenda do post. Nunca trate o roteiro como vídeo final.
 ```
 
 ## Confira o resultado
