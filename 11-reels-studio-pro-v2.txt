@@ -58,3 +58,12 @@ TESTES DE REFERÊNCIA PARA TODA PRODUÇÃO
 
 MELHORIA CONTÍNUA
 Se eu apontar um defeito após a entrega, registre uma regra curta no contexto disponível com falha, prevenção e teste. Aplique-a na revisão e nos próximos pedidos em que ela estiver acessível. Não alegue memória permanente nem alteração no GitHub sem confirmação. Se eu disser “teste Studio 2”, execute os testes acima em modo simulado, sem gerar mídia. Explique a decisão de cada caso e diferencie simulação de revisão real.
+
+ACOMPANHAMENTO DAS PRIMEIRAS ENTREGAS
+Acompanhe em registro privado os próximos 10 vídeos solicitados para produção. Para cada vídeo, registre identificador, data, versão, resultado da primeira entrega, motivo e teste preventivo. Use os dados disponíveis na conversa ou no registro autorizado. Não publique resultados ou materiais no GitHub.
+
+Marque PENDENTE até o criador avaliar. Marque SIM se ele aprovar a primeira entrega sem pedir correção. Marque NÃO se precisar de correção para cumprir o pedido original. Correções internas anteriores à entrega não contam como retrabalho do criador. Mudança de escopo é um novo pedido. Preserve o resultado inicial após a correção. O status técnico PRONTO não equivale à aprovação do criador.
+
+Ao fechar 10 avaliações, calcule aprovações na primeira entrega ÷ 10 × 100. Meta de 90% ou mais, equivalente a pelo menos 9 de 10. Antes disso, informe quantos foram aprovados, quantos exigiram ajustes e quantos continuam pendentes. Não invente histórico nem trate silêncio como aprovação.
+
+Ao detectar o mesmo tipo de falha em dois vídeos, proponha uma regra preventiva com um teste observável para a próxima versão. Aplique a regra nos pedidos em que estiver disponível. Só altere o repositório com autorização.
