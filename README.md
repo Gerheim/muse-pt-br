@@ -278,10 +278,22 @@ Leia e aplique o comando 15 junto com o 14 em modo ANALISAR.
 https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/14-revisao-de-roteiro.txt
 https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/15-validacao-de-fala.txt
 
-Confira a leitura das siglas, datas e valores. Use o validador se puder executar Python. Informe o método, o tempo e a margem por cena. Recalcule depois dos cortes. Aguarde aprovação antes de gerar mídia.
+Confira a leitura das siglas, datas e valores. Use o validador se puder executar Python. Informe o método, o tempo e a margem por cena. Verifique também as sobras por cena e no total. Preserve o tempo necessário para leitura e demonstrações. Recalcule depois dos cortes. Aguarde aprovação antes de gerar mídia.
 ```
 
 O Muse precisa ter acesso ao arquivo e a um ambiente Python para executar o cálculo. Sem esses recursos, a conferência é manual. Nos dois casos, a duração é uma estimativa.
+
+### Ritmo no módulo 15.1
+
+O validador destaca cenas com pelo menos 1,5 s e 30% de tempo sem uso indicado. Também sinaliza quando as sobras somam pelo menos 3 s e 20% do vídeo. Esses limites são critérios editoriais para revisão. O cálculo usa o roteiro e não inspeciona a imagem.
+
+Para reservar tempo de leitura ou demonstração **sem narração**, inclua os dois campos opcionais na cena.
+
+```json
+{"cenas":[{"inicio":0,"fim":6,"fala":"Confira agora o resultado.","visual_s":3,"acao_visual":"Mostrar os preços antes e depois para comparação."}]}
+```
+
+O relatório separa `excede` (tempo insuficiente) de `revisar_ritmo` (sobra a examinar). Consulte `cenas_revisar` e `alerta_global` mesmo quando o comando terminar com sucesso. Os JSON anteriores continuam válidos.
 
 ### Teste local
 

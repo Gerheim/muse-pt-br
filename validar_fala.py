@@ -72,7 +72,8 @@ def validar(dados):
     taxa = D(str(dados.get("taxa", "2.3")))
     if not taxa.is_finite() or taxa <= 0 or not dados["cenas"]:
         raise ValueError("informe taxa positiva e cenas")
-    ultimo = total = D(0)
+    ultimo = total = sobra = D(0)
+    revisar = []
     linhas = []
     for i, c in enumerate(dados["cenas"], 1):
         a, b = D(str(c["inicio"])), D(str(c["fim"]))
@@ -88,12 +89,36 @@ def validar(dados):
             raise ValueError("intervalo ou pausa inválida na cena " + str(i))
         limite = int((b-a-pausa)*taxa)
         tempo = D(n)/taxa + pausa
+        janela = b-a
+        visual = D(str(c.get("visual_s", 0)))
+        acao = c.get("acao_visual", "")
+        if (not visual.is_finite() or not 0 <= visual <= janela-pausa
+                or not isinstance(acao, str) or (visual and not acao.strip())):
+            raise ValueError("confira visual_s e acao_visual na cena " + str(i))
+        # Somente tempo visual exclusivo. Não descontar imagens simultâneas à fala.
+        livre = max(D(0), janela-pausa-visual)
+        limite_com_visual = int(livre*taxa)
+        conflito = n > limite_com_visual and n <= limite
+        restante = max(D(0), livre*taxa-n) / taxa
+        sobra += restante
+        alerta = restante >= D("1.5") and restante >= janela*D("0.30")
+        if alerta:
+            revisar.append(i)
         total += tempo
         ultimo = b
         linhas.append(dict(cena=i, leitura=fala, palavras=n, limite=limite,
                            previsto_s=format(tempo, ".2f"), margem_s=format(b-a-tempo, ".2f"),
-                           situacao="EXCEDE" if n > limite else "NO LIMITE" if n == limite and n else "OK"))
+                           visual_s=str(visual), acao_visual=acao.strip(),
+                           limite_com_visual=limite_com_visual,
+                           sem_destino_s=format(restante, ".2f"),
+                           sem_destino_pct=format(restante*100/janela, ".1f"),
+                           revisar_ritmo=alerta, conflito_visual=conflito,
+                           situacao="EXCEDE" if n > limite_com_visual else
+                           "NO LIMITE" if n == limite_com_visual and n else "OK"))
+    geral = sobra >= 3 and sobra >= ultimo*D("0.20")
     return dict(metodo="ESTIMATIVA", taxa=str(taxa), cenas=linhas,
+                sem_destino_s=format(sobra, ".2f"), sem_destino_pct=format(sobra*100/ultimo, ".1f"),
+                cenas_revisar=revisar, alerta_global=geral, revisar_ritmo=geral or bool(revisar),
                 palavras=sum(x["palavras"] for x in linhas), previsto_s=format(total, ".2f"),
                 duracao_s=str(ultimo), excede=any(x["situacao"] == "EXCEDE" for x in linhas))
 

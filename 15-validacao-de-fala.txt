@@ -1,4 +1,4 @@
-MUSE 15 | Tempo da fala em português brasileiro
+MUSE 15.1 | Tempo da fala em português brasileiro
 
 Revise o roteiro em modo ANALISAR, sem gerar mídia ou publicar. Aplique este cálculo na etapa 3 do comando 14. Respeite as autorizações do projeto. Separe a legenda original, a leitura da voz e a duração efetivamente medida.
 
@@ -18,4 +18,16 @@ O exemplo deve retornar 14 palavras e 6,89 s previstos em 9 s. Em caso de erro, 
 
 4. Sem Python, escreva a leitura completa e enumere cada palavra separada por espaços, excluindo pontuação isolada. PDF vira pê dê éfe, IA vira i á e US$ 0 vira zero dólar. Limite = piso((fim − início − pausa) × taxa). Previsão = palavras ÷ taxa + pausa. Compare sem arredondar. Some valores brutos e arredonde apenas para exibir. Uma cena acima do limite exige correção mesmo quando sobra tempo no total.
 
-5. Entregue ESTIMATIVA POR CÓDIGO ou ESTIMATIVA MANUAL, taxa, intervalos, expansões relevantes, palavras/limite, segundos previstos, margem e situação. Para EXCEDE, encurte ou redistribua e recalcule. Para NO LIMITE, destaque a menor margem e proponha corte opcional sem perder uma condição essencial. Não acelere a voz. Na produção autorizada, confira o áudio real por cena antes de renderizar. O script não mede áudio.
+5. Confira o ritmo mesmo quando excede for false. O cálculo estima o espaço entre as falas. Não mede atenção, silêncio real ou o que aparece na imagem.
+
+Se houver leitura ou demonstração prevista sem narração, informe na cena visual_s (segundos exclusivos) e acao_visual (descrição concreta). Exemplo de cena com três segundos para acompanhar uma ação:
+{"inicio":0,"fim":6,"fala":"Confira agora o resultado.","visual_s":3,"acao_visual":"Mostrar o preço antes e depois para comparação."}
+
+Não conte a mesma pausa duas vezes. Uma imagem que acompanha a fala não consome tempo adicional. Em cenas totalmente visuais use fala vazia, visual_s igual à janela e descreva a ação. Não invente duração para remover um alerta. Se a duração for desconhecida, mantenha visual_s em zero e indique a pendência.
+
+• margem_s representa a janela menos a fala e a pausa. sem_destino_s é a parte positiva dessa margem depois de descontar visual_s. O total soma as sobras positivas sem compensar cenas estouradas.
+• Use limite_com_visual ao revisar o espaço para falar. Se a fala couber sozinha mas disputar tempo com a demonstração, conflito_visual será verdadeiro e a situação será EXCEDE. Redistribua o tempo, preserve a demonstração útil e recalcule.
+• Por cena, revisar_ritmo sinaliza sobra de pelo menos 1,5 s que ocupe pelo menos 30% da janela. No vídeo, alerta_global sinaliza pelo menos 3 s acumulados e 20% da duração. São referências editoriais iniciais. O campo revisar_ritmo na raiz considera qualquer um dos alertas. Eles não bloqueiam a produção por si só nem alteram o código de saída.
+• Para cada alerta, informe a janela, os segundos e o percentual. Verifique a ação prevista. Se o tempo for útil, registre a justificativa. Caso contrário, proponha encurtar ou redistribuir o trecho. Se apenas o total disparar, examine as maiores sobras primeiro. Não preencha silêncio com frases genéricas nem acelere a locução. Recalcule após qualquer mudança. Sem Python, aplique os mesmos critérios manualmente.
+
+6. Entregue ESTIMATIVA POR CÓDIGO ou ESTIMATIVA MANUAL, taxa, intervalos, expansões relevantes, palavras/limite, segundos previstos, margem e situação. Para EXCEDE, encurte ou redistribua e recalcule. Para NO LIMITE, destaque a menor margem e proponha corte opcional sem perder uma condição essencial. Não acelere a voz. Na produção autorizada, confira o áudio real por cena antes de renderizar. O script não mede áudio.
