@@ -1,6 +1,6 @@
 # Muse em português • use.easy.ai
 
-Quatorze comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
+Quinze comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
 
 ## Reels Studio Pro 2.0 • Comece aqui
 
@@ -11,6 +11,8 @@ Para trabalhar a partir de um Reel, [ative o comando 12](#12-ritmo-por-referênc
 Para manter o mesmo avatar em vários vídeos, [ative o comando 13](#13-identidade-digital-do-apresentador).
 
 Para conferir o tempo de cada fala e as fontes antes de gerar mídia, [ative o comando 14](#14-revisão-de-roteiro).
+
+Para calcular a duração com siglas e números por extenso, [ative o comando 15](#15-tempo-da-fala).
 
 ## Escolha seu comando
 
@@ -30,6 +32,7 @@ Para conferir o tempo de cada fala e as fontes antes de gerar mídia, [ative o c
 | Analisar o ritmo de um vídeo e testar uma abertura original | [Ritmo por referência](12-ritmo-por-referencia.txt) |
 | Manter o avatar e a voz entre cenas | [Identidade Digital do Apresentador](13-identidade-digital-do-apresentador.txt) |
 | Conferir falas, prazos e promessas antes de gravar | [Revisão de roteiro](14-revisao-de-roteiro.txt) |
+| Calcular a duração por cena com siglas, moedas e datas | [Tempo da fala](15-validacao-de-fala.txt) |
 
 ## Como usar
 
@@ -262,6 +265,29 @@ Revise meu roteiro para 40 a 45 segundos. Confira as fontes e os prazos. Calcule
 ```
 
 Se o Muse não conseguir abrir o link, anexe o texto do comando. O cálculo sem áudio é uma estimativa. O comando inclui exemplos para conferir os resultados.
+
+## 15. Tempo da fala
+
+O [comando 15](15-validacao-de-fala.txt) complementa a etapa 3 do comando 14. Cole o bloco e acrescente o roteiro com os tempos das cenas.
+
+```text
+Leia e aplique o comando 15 junto com o 14 em modo ANALISAR.
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/14-revisao-de-roteiro.txt
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/15-validacao-de-fala.txt
+
+Confira a leitura das siglas, datas e valores. Use o validador se puder executar Python. Informe o método, o tempo e a margem por cena. Recalcule depois dos cortes. Aguarde aprovação antes de gerar mídia.
+```
+
+O Muse precisa ter acesso ao arquivo e a um ambiente Python para executar o cálculo. Sem esses recursos, a conferência é manual. Nos dois casos, a duração é uma estimativa.
+
+### Teste local
+
+Salve o [validador](validar_fala.py) e os [testes](test_validar_fala.py) na mesma pasta. Use Python 3.10 ou superior, sem pacotes adicionais. Copie o JSON de exemplo do comando 15 para `cenas.json`. No terminal Bash, execute
+
+```bash
+python3 -m unittest -v test_validar_fala
+python3 validar_fala.py < cenas.json
+```
 
 ## Confira o resultado
 

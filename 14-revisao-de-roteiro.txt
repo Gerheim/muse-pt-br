@@ -19,6 +19,9 @@ Mostre a evidência ou o resultado no primeiro quadro, compreensível sem som. S
 
 Defina início e fim de cada cena em segundos. Marque pausas, respirações e momentos sem fala. Na falta de indicação, reserve 0,4 s por cena narrada como estimativa editorial ajustável. Conte cada pausa uma vez. Confira lacunas, sobreposições e o tempo final.
 
+Aplique o comando 15 nesta etapa. Use o validador Python quando disponível e informe ESTIMATIVA MANUAL se não executar. Confira cada sigla pela pronúncia, inclusive PDF (pê dê éfe) e IA (i á). Destaque cenas no limite e a menor margem. Some tempos sem arredondar até o fim.
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/15-validacao-de-fala.txt
+
 Faça uma cópia da fala como será pronunciada. Expanda números, datas, moedas, símbolos e siglas. Exemplo: se “US$ 0” for lido “zero dólar”, conte duas palavras. Conte palavras separadas por espaços, sem pontuação isolada. Exclua instruções e texto que só aparece na tela. Preserve a grafia oficial nas legendas.
 
 Use a velocidade natural medida em referência autorizada, descontando as pausas já reservadas. Sem medição, use 2,3 palavras por segundo. Informe a taxa e a hipótese de pausa.

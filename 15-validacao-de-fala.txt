@@ -1,0 +1,21 @@
+MUSE 15 | Tempo da fala em português brasileiro
+
+Revise o roteiro em modo ANALISAR, sem gerar mídia ou publicar. Aplique este cálculo na etapa 3 do comando 14. Respeite as autorizações do projeto. Separe a legenda original, a leitura da voz e a duração efetivamente medida.
+
+1. Prepare cenas contíguas a partir de zero, com tempos em segundos. Inclua trechos silenciosos com fala vazia. Use apenas o texto narrado. A taxa padrão é 2,3 palavras por segundo, com 0,4 s de pausa por cena narrada. Ajuste pela referência medida quando disponível. Não conte pausas duas vezes.
+
+2. Se puder executar Python, use o script do projeto em ambiente local, sem enviar roteiros privados a serviços externos. Se não puder obter ou executar o script, declare ESTIMATIVA MANUAL e aplique as mesmas contas. Nunca afirme execução sem resultado.
+
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/validar_fala.py
+
+Formato do arquivo cenas.json
+{"taxa":2.3,"cenas":[{"inicio":0,"fim":5,"fala":"IA em PDF por US$ 0."},{"inicio":5,"fim":9,"fala":"Hoje às 19:20.","leitura":"Hoje às dezenove e vinte.","pausa":0.4}]}
+
+Execute python3 validar_fala.py < cenas.json
+O exemplo deve retornar 14 palavras e 6,89 s previstos em 9 s. Em caso de erro, corrija a entrada e repita. Confira a chave excede no JSON. O código de saída 1 também pode indicar entrada inválida, que não produz relatório.
+
+3. Revise a leitura de cada linha. O script expande PDF, IA, API, GPT, CPF, DM em maiúsculas, inteiros de 0 a 999999 sem separador de milhar, percentual inteiro, datas dia/mês com ano opcional de quatro dígitos e R$ ou US$ com centavos opcionais de dois dígitos. As pronúncias são convenções editáveis. Para outras siglas, horas, códigos, marcas, decimais, abreviações ou pronúncia diferente, forneça no campo leitura a frase INTEIRA como será dita, por extenso. Isso substitui a expansão automática. Confira termos desconhecidos mesmo se o script aceitar a entrada. Não soletre palavras de destaque como CERTIFICADO. Não acrescente artigos implícitos. Não altere a grafia da legenda.
+
+4. Sem Python, escreva a leitura completa e enumere cada palavra separada por espaços, excluindo pontuação isolada. PDF vira pê dê éfe, IA vira i á e US$ 0 vira zero dólar. Limite = piso((fim − início − pausa) × taxa). Previsão = palavras ÷ taxa + pausa. Compare sem arredondar. Some valores brutos e arredonde apenas para exibir. Uma cena acima do limite exige correção mesmo quando sobra tempo no total.
+
+5. Entregue ESTIMATIVA POR CÓDIGO ou ESTIMATIVA MANUAL, taxa, intervalos, expansões relevantes, palavras/limite, segundos previstos, margem e situação. Para EXCEDE, encurte ou redistribua e recalcule. Para NO LIMITE, destaque a menor margem e proponha corte opcional sem perder uma condição essencial. Não acelere a voz. Na produção autorizada, confira o áudio real por cena antes de renderizar. O script não mede áudio.
