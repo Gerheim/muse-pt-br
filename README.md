@@ -1,6 +1,6 @@
 # Muse em português • use.easy.ai
 
-Treze comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
+Quatorze comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
 
 ## Reels Studio Pro 2.0 • Comece aqui
 
@@ -9,6 +9,8 @@ Para produzir um vídeo, [copie o comando de ativação](#ativar-studio-2) e fa�
 Para trabalhar a partir de um Reel, [ative o comando 12](#12-ritmo-por-referência).
 
 Para manter o mesmo avatar em vários vídeos, [ative o comando 13](#13-identidade-digital-do-apresentador).
+
+Para conferir o tempo de cada fala e as fontes antes de gerar mídia, [ative o comando 14](#14-revisão-de-roteiro).
 
 ## Escolha seu comando
 
@@ -27,6 +29,7 @@ Para manter o mesmo avatar em vários vídeos, [ative o comando 13](#13-identida
 | Produzir com validação de fontes, revisão do MP4 e acompanhamento de qualidade | [Reels Studio Pro 2.0](11-reels-studio-pro-v2.txt) |
 | Analisar o ritmo de um vídeo e testar uma abertura original | [Ritmo por referência](12-ritmo-por-referencia.txt) |
 | Manter o avatar e a voz entre cenas | [Identidade Digital do Apresentador](13-identidade-digital-do-apresentador.txt) |
+| Conferir falas, prazos e promessas antes de gravar | [Revisão de roteiro](14-revisao-de-roteiro.txt) |
 
 ## Como usar
 
@@ -246,6 +249,19 @@ Modo ANALISAR. O vídeo anexado é a referência do apresentador. Use a ficha pr
 ```
 
 Se o link não abrir, anexe o arquivo de instruções. Depois da análise, peça **PILOTO** para testar a abertura, **REVISAR** para conferir um arquivo ou **PRODUZIR** para montar o vídeo completo. A execução depende dos recursos disponíveis na conversa. O comando não conecta o Muse ao Flow nem garante a reprodução de rosto e voz.
+
+## 14. Revisão de roteiro
+
+Use o [comando 14](14-revisao-de-roteiro.txt) com um roteiro pronto ou junto com o Studio 2.0. Cole o bloco abaixo e acrescente seu roteiro e os links das fontes.
+
+```text
+Leia e aplique o comando 14 em modo ANALISAR.
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/14-revisao-de-roteiro.txt
+
+Revise meu roteiro para 40 a 45 segundos. Confira as fontes e os prazos. Calcule o tempo de cada fala com pausas, reescreva os trechos longos e recalcule. Alinhe capa, legenda e mensagem privada. Mostre o roteiro revisado e aguarde minha aprovação. Não gere mídia.
+```
+
+Se o Muse não conseguir abrir o link, anexe o texto do comando. O cálculo sem áudio é uma estimativa. O comando inclui exemplos para conferir os resultados.
 
 ## Confira o resultado
 
