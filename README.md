@@ -1,6 +1,6 @@
 # Muse em português • use.easy.ai
 
-Quinze comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
+Dezesseis comandos gratuitos para quem cria conteúdo com IA. Projeto independente, sem vínculo com a Meta.
 
 ## Reels Studio Pro 2.0 • Comece aqui
 
@@ -13,6 +13,8 @@ Para manter o mesmo avatar em vários vídeos, [ative o comando 13](#13-identida
 Para conferir o tempo de cada fala e as fontes antes de gerar mídia, [ative o comando 14](#14-revisão-de-roteiro).
 
 Para calcular a duração com siglas e números por extenso, [ative o comando 15](#15-tempo-da-fala).
+
+Para revisar o MP4 exportado, [ative o comando 16](#16-auditoria-do-vídeo-exportado).
 
 ## Escolha seu comando
 
@@ -33,6 +35,7 @@ Para calcular a duração com siglas e números por extenso, [ative o comando 15
 | Manter o avatar e a voz entre cenas | [Identidade Digital do Apresentador](13-identidade-digital-do-apresentador.txt) |
 | Conferir falas, prazos e promessas antes de gravar | [Revisão de roteiro](14-revisao-de-roteiro.txt) |
 | Calcular a duração por cena com siglas, moedas e datas | [Tempo da fala](15-validacao-de-fala.txt) |
+| Detectar problemas de áudio, imagem e legendas no MP4 | [Auditoria do vídeo exportado](16-auditoria-de-video.txt) |
 
 ## Como usar
 
@@ -288,6 +291,31 @@ Salve o [validador](validar_fala.py) e os [testes](test_validar_fala.py) na mesm
 python3 -m unittest -v test_validar_fala
 python3 validar_fala.py < cenas.json
 ```
+
+## 16. Auditoria do vídeo exportado
+
+Anexe o MP4 final e cole o bloco abaixo. O [comando 16](16-auditoria-de-video.txt) também faz parte da etapa 4 do Studio 2.0.
+
+```text
+Leia e aplique o comando 16 em modo REVISAR.
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/16-auditoria-de-video.txt
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/auditar_video.py
+
+Analise o MP4 anexado. Informe o que conseguiu executar, ver e ouvir. Mostre os trechos que precisam de revisão com tempos e sugestões. Não edite nem publique.
+```
+
+### Execução local
+
+Salve [auditar_video.py](auditar_video.py) e [test_auditar_video.py](test_auditar_video.py) na mesma pasta. Use Python 3.10+ e FFmpeg com FFprobe no PATH. Testado com Python 3.12 e FFmpeg 7.1. O script lê arquivos locais de até 10 minutos e apenas imprime o relatório. Os testes usam mídias sintéticas temporárias.
+
+```bash
+python3 -m unittest -v test_auditar_video
+python3 auditar_video.py "final.mp4" > auditoria.json
+```
+
+Abra o JSON e confira os alertas. Para verificar um SRT, acrescente `--srt legenda.srt` antes da saída. Para comparar os tempos com uma referência independente da voz, acrescente também `--fala fala.srt`. Use blocos correspondentes e tempos medidos no áudio final. O script não transcreve a voz nem lê as legendas gravadas na imagem.
+
+O relatório sinaliza possíveis cortes e congelamentos. Revise as marcações no vídeo. Uma cartela estática pode ser intencional, e mudanças de imagem podem ocorrer dentro da mesma cena. Os limites são referências editoriais do canal.
 
 ## Confira o resultado
 

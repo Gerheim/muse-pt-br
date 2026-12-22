@@ -1,0 +1,34 @@
+MUSE 16 | Auditoria do vídeo exportado • use.easy.ai
+
+Ative na etapa 4 do Studio Pro 2.0 ou use em modo REVISAR com um MP4 já exportado. Em revisão, preserve o original. Não gere mídia, publique, envie mensagens ou altere arquivos do usuário sem autorização. Mantenha o vídeo, as legendas, a voz e o relatório no ambiente privado. Se o pedido for apenas de roteiro, use os comandos 14 e 15 e deixe a auditoria pendente.
+
+1. Confira a capacidade real
+
+Use o arquivo final local. Confirme se consegue abrir, ver e ouvir o vídeo, executar Python 3.10+ e localizar FFmpeg e FFprobe. São capacidades distintas. Use a versão do script disponível no projeto.
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/auditar_video.py
+
+Comando básico
+python3 auditar_video.py "final.mp4" > auditoria.json
+
+Com legendas e tempos da voz disponíveis
+python3 auditar_video.py "final.mp4" --srt "legenda.srt" --fala "fala.srt" > auditoria.json
+
+Aguarde a conclusão e leia o JSON. Falha ou relatório vazio significa AUDITORIA INCOMPLETA. Sem execução, faça as verificações acessíveis e identifique a revisão como manual. Não atribua ao script medições que não fez. O código de saída zero indica relatório produzido. Leia os alertas antes de concluir.
+
+2. Interprete o relatório
+
+• Analise o primeiro vídeo e a primeira faixa de áudio. Para várias versões ou idiomas, verifique se são as faixas da entrega. Confira duração, resolução, rotação, proporção de exibição, codecs e taxa média de quadros. Referência do canal para Reels: vertical 9:16, 1080 × 1920 quando a fonte permitir. Não estique a imagem.
+• Compare volume integrado com a referência editorial de −15 LUFS (tolerância de 2 LU) e pico verdadeiro até −1 dBTP. Valor nulo pode indicar silêncio ou sinal insuficiente. Escute em volume normal antes de mexer na mixagem. O script não normaliza o som.
+• Confira pausas abaixo de −40 dB por pelo menos 0,8 s. Ouça um segundo antes e depois de cada ponto suspeito, além da primeira e da última sílaba. Os tempos de áudio são relativos ao início da faixa. Some inicio_relativo_s para localizá-los no vídeo. Quedas rápidas de volume e som forte nas extremidades são indícios. Música pode esconder uma palavra cortada.
+• Revise intervalos pretos a partir de 0,15 s e estáticos a partir de 1,5 s. O detector usa imagem reduzida. Confirme visualmente se é uma falha, uma pausa de leitura ou uma cartela prevista. Não remova uma tela intencional só por haver alerta.
+• planos_estimados_s usa mudanças visuais detectadas, com início, fim e duração em segundos. Compare com o roteiro. Um zoom ou flash pode dividir um plano e cortes suaves podem passar despercebidos. Não declare que a cena narrativa foi medida exatamente com base apenas nessa lista.
+
+3. Confira as legendas
+
+Use SRT simples em UTF-8 com tempos relativos ao vídeo. Com --srt, confira intervalos, sobreposições e fim além do vídeo. Para --fala, forneça outro SRT com tempos extraídos independentemente do áudio real, mesmo número de blocos, mesma divisão de frases e mesma ordem. Não reutilize o SRT da legenda como referência. Diferenças maiores que 250 ms no início ou fim geram alerta. Não há transcrição nem reconhecimento de texto embutido no script. Sem referência independente, informe sincronia não medida. Em legendas queimadas, veja o MP4 e confira grafia, cortes, posição e correspondência com a fala.
+
+4. Feche a revisão
+
+Entregue status, método, duração, resolução, LUFS, pico e os principais achados com tempo, evidência e ajuste recomendado. Separe alertas confirmados, escolhas intencionais e verificações pendentes. SEM ALERTAS AUTOMÁTICOS não aprova o vídeo. Faça as três passagens do Studio 2.0 (imagem, áudio e reprodução completa) quando disponíveis.
+
+Na produção já autorizada, corrija em cópia apenas os defeitos confirmados, sem trocar voz ou conteúdo aprovado. Reexporte, execute de novo e compare os dois relatórios. Na revisão isolada, entregue o diagnóstico e pare.

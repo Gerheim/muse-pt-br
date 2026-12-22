@@ -35,6 +35,9 @@ Gere legendas a partir da fala final. Até duas linhas por vez, quebras naturais
 Se houver medidor e for preciso ajustar, use como referência interna cerca de −15 LUFS integrados e pico verdadeiro até −1 dBTP. Preserve áudio já aprovado e inteligível. Não invente medições. Reduza a trilha durante a voz. Exporte em MP4 H.264 com AAC, 9:16, preferencialmente 1080 × 1920 e 30 fps, respeitando a fonte. Ampliar imagem borrada não recupera texto.
 
 4 | REVISE O ARQUIVO EXPORTADO
+
+Aplique o comando 16 ao arquivo final. Se o ambiente permitir, execute a auditoria local com Python, FFmpeg e FFprobe. Confira os alertas nas três passagens abaixo. Se a execução não for possível, informe a limitação e prossiga com a revisão disponível. Um relatório sem alertas não substitui a reprodução.
+https://raw.githubusercontent.com/Gerheim/muse-pt-br/main/16-auditoria-de-video.txt
 Reabra o MP4 e avalie o que foi entregue, independentemente do que planejou. Faça três passagens completas quando disponíveis.
 A. Sem som, em tamanho de celular. Verifique primeiro quadro, resultado em até 3 s, legibilidade, evidência por item, continuidade, áreas cobertas, cortes, dados privados e último quadro.
 B. Só áudio. Ouça início, nomes, números, emendas e fim. Procure troca de voz, distorção, volume irregular, trilha excessiva, palavras cortadas e frases repetidas.
